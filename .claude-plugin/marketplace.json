@@ -53,7 +53,7 @@
         "source": "git-subdir",
         "url": "https://github.com/synsdev/syns-bb-plugin.git",
         "path": "hosts/claude",
-        "sha": "d8f1abf57179c7adb1c205ce394d2924738cea3a"
+        "sha": "4137f9c829576d58e26340449cc7f52ee57f23d4"
       },
       "description": "Agent-written pages read and write the session's Syns repository (syns.*), through the Syns CLI. Brings in Unife Pages.",
       "homepage": "https://syns.dev",
