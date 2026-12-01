@@ -1,7 +1,7 @@
 {
   "name": "syns",
   "description": "Syns for Claude Code: one install for syncing your Syns files.",
-  "version": "0.8.0",
+  "version": "0.8.1",
   "owner": {
     "name": "Bartosz Sojka",
     "email": "bartsoj@gmail.com"
@@ -25,7 +25,7 @@
       "name": "syns-sync",
       "source": "./plugins/syns-sync",
       "description": "Installs the Syns CLI if it is missing; pulls on session start and syncs on every Stop, continuing the agent only when a resolution is required.",
-      "version": "0.5.0",
+      "version": "0.6.0",
       "author": {
         "name": "Bartosz Sojka",
         "email": "bartsoj@gmail.com"

@@ -6,6 +6,12 @@ follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.8.1] — 2026-12-01
+
+### Added
+
+- `syns-sync` 0.6.0: in a Syns folder, the session start adds one line to Claude's context: "This folder is a Syns workspace, shown on syns.dev. Before you build or change its pages, run `syns guide`." It comes after a pull that lands, and after the resolution instruction when one is pending. Outside a Syns folder, and with a CLI that has no `syns guide`, nothing is added. `syns upgrade` brings the command.
+
 ## [0.8.0] — 2026-12-01
 
 ### Removed

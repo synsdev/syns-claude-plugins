@@ -2,7 +2,7 @@
 
 Install it alone with `claude plugin install syns-sync --marketplace synsdev/syns-claude-plugins`, or with everything through `syns`.
 
-Two lifecycle hooks. The plugin ships no skill: setting up Syns is [syns.app/skill.md](https://syns.app/skill.md), which any agent reads with nothing installed.
+Two lifecycle hooks. The plugin ships no skill: how Syns works, and how to build pages for syns.dev, is `syns guide`, which any agent runs with the CLI alone.
 
 | Surface | Action |
 |:--|:--|
@@ -15,8 +15,8 @@ Each hook is one command line in `hooks/hooks.json`, with no script behind it. I
 
 | `syns` exits | `SessionStart` | `Stop` |
 |:--|:--|:--|
-| `0`: synced, no changes, or not a Syns folder | nothing | nothing |
-| `4`: resolution required | the CLI's instruction goes into Claude's context, asking it to finish the resolution before new work | exit `2`: Claude is sent back with the CLI's instruction |
+| `0`: synced, no changes, or not a Syns folder | in a Syns folder, one line naming `syns guide` goes into Claude's context; elsewhere nothing | nothing |
+| `4`: resolution required | the CLI's instruction goes into Claude's context, asking it to finish the resolution before new work, then the line naming `syns guide` | exit `2`: Claude is sent back with the CLI's instruction |
 | anything else: a credential or permission failure, an unreachable server, a validation failure, attention required | the CLI's own line, shown to you | the CLI's own line, shown to you (`ctrl+o`); Claude is not continued |
 
 The instruction tells Claude what advanced, what is preserved and how to finish, and nothing publishes past a moved head until Claude runs `syns resolution continue`. Stop sends Claude back once per turn. If Claude stops again in the same turn with the resolution unfinished, the hook shows you the instruction instead of blocking again, and your next prompt starts over.
@@ -35,7 +35,7 @@ Each of these values is only a default: a value you set in your environment alwa
 ## Behavior contract
 
 - **Outside Syns repos: silent no-op.** No stdout, no stderr, exit 0.
-- **A successful pull or sync prints nothing.**
+- **A successful pull or sync prints nothing** but, in a Syns folder, one line naming `syns guide`, and only where the CLI has that command.
 - **Only a resolution continues Claude.** Every other failure is shown to you and ends the turn normally.
 - **Stop is per-turn.** Each turn publishes what the folder holds at that moment, edits from other writers included; a turn that changed nothing publishes nothing.
 - **`SYNS_PUSH_MESSAGE` is no longer read.** `syns sync` takes no commit message.

@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "syns-sync",
   "displayName": "Syns Sync",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Installs the Syns CLI if it is missing; pulls on session start and syncs on every Stop, continuing the agent only when a resolution is required.",
   "author": {
     "name": "Bartosz Sojka",
