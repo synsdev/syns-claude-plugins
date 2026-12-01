@@ -1,7 +1,7 @@
 {
   "name": "syns",
-  "description": "Syns for Claude Code: one install for syncing and pages over your Syns files.",
-  "version": "0.7.1",
+  "description": "Syns for Claude Code: one install for syncing your Syns files.",
+  "version": "0.8.0",
   "owner": {
     "name": "Bartosz Sojka",
     "email": "bartsoj@gmail.com"
@@ -10,8 +10,8 @@
     {
       "name": "syns",
       "source": "./plugins/syns",
-      "version": "0.7.1",
-      "description": "Everything Syns gives Claude Code, in one install: syns-sync and syns-pages (with Unife Pages), and a program for a computer of yours at your Syns live door.",
+      "version": "0.8.0",
+      "description": "Everything Syns gives Claude Code, in one install: syns-sync.",
       "author": {
         "name": "Bartosz Sojka",
         "email": "bartsoj@gmail.com"
@@ -46,30 +46,11 @@
         "auto-commit",
         "session-hooks"
       ]
-    },
-    {
-      "name": "syns-pages",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/synsdev/syns-bb-plugin.git",
-        "path": "hosts/claude",
-        "sha": "4137f9c829576d58e26340449cc7f52ee57f23d4"
-      },
-      "description": "Agent-written pages read and write the session's Syns repository (syns.*), through the Syns CLI. Brings in Unife Pages.",
-      "homepage": "https://syns.dev",
-      "repository": "https://github.com/synsdev/syns-bb-plugin",
-      "license": "MIT",
-      "category": "productivity"
-    },
-    {
-      "name": "unife-pages",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/unifedev/unife-pages.git"
-      },
-      "description": "Unife Pages: every agent session gets a page it writes for you and you answer from.",
-      "homepage": "https://github.com/unifedev/unife-pages",
-      "license": "MIT"
     }
-  ]
+  ],
+  "renames": {
+    "syns-pages": null,
+    "unife-pages": null
+  },
+  "forceRemoveDeletedPlugins": true
 }

@@ -6,6 +6,14 @@ follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.8.0] — 2026-12-01
+
+### Removed
+
+- `syns-pages` and `unife-pages` are no longer listed here, and `syns` installs `syns-sync` only. Update with `claude plugin marketplace update syns`, then `claude plugin update syns@syns`. Claude Code then turns both off, and uninstalls them at your next session start; where you installed them for one project only, the next session in that project turns them off.
+- To keep Unife Pages, install it from its own marketplace right after the marketplace update: `claude plugin install unife-pages --marketplace unifedev/unife-pages`. If you don't keep it, its daemon runs until you restart the computer or stop it: `node ~/.claude/plugins/cache/syns/unife-pages/<version>/bin/unife-pages.js daemon stop`.
+- `syns`: `machine/`, the program for a computer at your Syns live door. Syns live is retired.
+
 ## [0.7.1] — 2026-11-13
 
 ### Fixed
