@@ -6,6 +6,14 @@ follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.9.0] — 2026-12-01
+
+### Changed
+
+- `syns-sync` is now part of `syns`: `syns` 0.9.0 carries the same two hooks, unchanged, and `syns-sync` is no longer listed. Update with `claude plugin marketplace update syns`, then `claude plugin update syns@syns`, before your next session: Claude Code moves `syns-sync@syns` in your settings to `syns@syns` and uninstalls `syns-sync`. A session that starts between the two commands has no sync, and `/plugin` shows that `syns-sync@syns` isn't installed; `claude plugin update syns@syns` brings sync back.
+- If you installed `syns-sync` alone, Claude Code moves it to `syns` by itself. The first session after the marketplace update has no sync, and `/plugin` shows that `syns` isn't cached; `/reload-plugins` in it, or your next session, brings sync back.
+- `syns`'s README says how to see and update the Syns CLI's version: `syns --version`, `syns upgrade`.
+
 ## [0.8.1] — 2026-12-01
 
 ### Added

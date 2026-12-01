@@ -1,7 +1,7 @@
 {
   "name": "syns",
   "description": "Syns for Claude Code: one install for syncing your Syns files.",
-  "version": "0.8.1",
+  "version": "0.9.0",
   "owner": {
     "name": "Bartosz Sojka",
     "email": "bartsoj@gmail.com"
@@ -10,22 +10,8 @@
     {
       "name": "syns",
       "source": "./plugins/syns",
-      "version": "0.8.0",
-      "description": "Everything Syns gives Claude Code, in one install: syns-sync.",
-      "author": {
-        "name": "Bartosz Sojka",
-        "email": "bartsoj@gmail.com"
-      },
-      "homepage": "https://syns.dev",
-      "repository": "https://github.com/synsdev/syns-claude-plugins",
-      "license": "MIT",
-      "category": "version-control"
-    },
-    {
-      "name": "syns-sync",
-      "source": "./plugins/syns-sync",
+      "version": "0.9.0",
       "description": "Installs the Syns CLI if it is missing; pulls on session start and syncs on every Stop, continuing the agent only when a resolution is required.",
-      "version": "0.6.0",
       "author": {
         "name": "Bartosz Sojka",
         "email": "bartsoj@gmail.com"
@@ -50,7 +36,8 @@
   ],
   "renames": {
     "syns-pages": null,
-    "unife-pages": null
+    "unife-pages": null,
+    "syns-sync": "syns"
   },
   "forceRemoveDeletedPlugins": true
 }

@@ -2,8 +2,8 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "syns",
   "displayName": "Syns",
-  "version": "0.8.0",
-  "description": "Everything Syns gives Claude Code, in one install: syncing your work.",
+  "version": "0.9.0",
+  "description": "Installs the Syns CLI if it is missing; pulls on session start and syncs on every Stop, continuing the agent only when a resolution is required.",
   "author": {
     "name": "Bartosz Sojka",
     "email": "bartsoj@gmail.com"
@@ -11,7 +11,11 @@
   "homepage": "https://syns.dev",
   "repository": "https://github.com/synsdev/syns-claude-plugins",
   "license": "MIT",
-  "dependencies": [
-    "syns-sync"
+  "keywords": [
+    "syns",
+    "version-control",
+    "multi-agent",
+    "automation",
+    "hooks"
   ]
 }
