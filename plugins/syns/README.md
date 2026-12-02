@@ -33,6 +33,7 @@ Each of these values is only a default: a value you set in your environment alwa
 
 - Syns CLI 0.3.0 or newer (`syns --version`; `syns upgrade` updates it). The plugin installs the CLI only when it is missing, and never updates it. An older CLI answers `Stop` with `unrecognized subcommand 'sync'`.
 - macOS and Linux. The hook lines are POSIX shell.
+- The hooks find `syns` on your `PATH`, else where the installer puts it: `$SYNS_INSTALL_DIR/bin`, `$CARGO_HOME/bin` (or `~/.cargo/bin`), then `~/.local/bin`. So a session started from a shell opened before the install still pulls and syncs. Found there, `SessionStart` also puts that folder on the `PATH` of the commands Claude runs (`CLAUDE_ENV_FILE`), so `syns guide` runs there too.
 
 ## Behavior contract
 

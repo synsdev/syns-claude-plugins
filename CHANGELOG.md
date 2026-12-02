@@ -6,6 +6,12 @@ follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.9.1] — 2026-12-02
+
+### Fixed
+
+- `syns` 0.9.1: a session started from a shell opened before the Syns CLI was installed pulls and syncs again. The hooks used to look for `syns` only on that shell's `PATH`, so they did nothing, silently, and each session start ran the installer again. They now look where the installer puts it when it is not on `PATH`: `$SYNS_INSTALL_DIR/bin`, `$CARGO_HOME/bin` (or `~/.cargo/bin`), then `~/.local/bin`, and the session that installs the CLI uses it at once. Found there, the session start also puts that folder on the `PATH` of the commands Claude runs, so `syns guide` runs there too. Update with `claude plugin marketplace update syns`, then `claude plugin update syns@syns`.
+
 ## [0.9.0] — 2026-12-01
 
 ### Changed
